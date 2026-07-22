@@ -26,7 +26,6 @@ python main.py
 ```
 ## 📋 Example Output
 
-text
 What would you like? (espresso/latte/cappuccino): espresso
 Please enter coins:
 How many quarters: 6.

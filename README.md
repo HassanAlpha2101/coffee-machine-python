@@ -28,9 +28,9 @@ python main.py
 
 What would you like? (espresso/latte/cappuccino): espresso
 Please enter coins:
-How many quarters: 6.
-How many dimes: 0.
-How many nickels: 0.
-How many pennies: 0.
+How many quarters?: 6
+How many dimes?: 0
+How many nickels?: 0
+How many pennies?: 0
 Here is $0.00 in change.
-Here is your espresso . 
+Here is your espresso.
